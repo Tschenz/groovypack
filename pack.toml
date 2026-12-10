@@ -1,0 +1,13 @@
+name = "GroovyPack"
+author = "Jens"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "006499ac6667393434ca43c636355253a60bf4eed40d9230d9a28567bfdbdccc"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

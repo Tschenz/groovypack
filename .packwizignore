@@ -1,0 +1,7 @@
+.git/**
+.gitattributes
+.gitignore
+.packwizignore
+packwiz.exe
+urls.txt
+push-pack.bat
