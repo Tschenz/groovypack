@@ -506,6 +506,11 @@ hash = "0ea8ab3c8eebc336062f5e2da28c50f460fdc555913a9a66e4f27972c3a5e1ef"
 metafile = true
 
 [[files]]
+file = "mods/veil.pw.toml"
+hash = "475a240821a858455d59d6e703a209a18bc24d692b4a2716dc42b46c558ffc83"
+metafile = true
+
+[[files]]
 file = "mods/weather-glass.pw.toml"
 hash = "8e2a631be0d78b17cf7dd8c8d65df3cd839b4d6971dfc028a029c4287854d644"
 metafile = true
