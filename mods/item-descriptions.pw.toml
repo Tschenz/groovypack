@@ -1,13 +1,13 @@
 name = "Item Descriptions"
-filename = "item-descriptions-1.11+1.21.jar"
+filename = "item_descriptions-2.8.6+26.2-neoforge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/UaizcMKP/versions/KEOf5Mq4/item-descriptions-1.11%2B1.21.jar"
+url = "https://cdn.modrinth.com/data/UaizcMKP/versions/JGSI6gjz/item_descriptions-2.8.6%2B26.2-neoforge.jar"
 hash-format = "sha512"
-hash = "662e68b6ba3057cf68d104547b6381f157e3071edf3e5763482f5441aa43c44632d2a8961a931efcdf71726d5105dfff190b48fba3ed109ed1ed2f5916cea4ef"
+hash = "936d43144d8ce90e491d4dadd30129d603416073cf8ff25a6fc858810debff06e447fa34dcc55b249b267a10f6554d69e55d06db62ced1446f6e7d1127f0a5b9"
 
 [update]
 [update.modrinth]
 mod-id = "UaizcMKP"
-version = "KEOf5Mq4"
+version = "JGSI6gjz"
