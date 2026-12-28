@@ -1,0 +1,13 @@
+name = "Genesis - World Previewer & Pregenerator"
+filename = "Genesis-2.4.1-NEOFORGE.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xXuFelru/versions/d8JY0GLH/Genesis-2.4.1-NEOFORGE.jar"
+hash-format = "sha512"
+hash = "fc547b451e05d25271eb214fd10bf7a06975d41ee84ca107d3964012b91186b0716e3e6d9294730d7cb64301550ae46a94c2e637a1e728b5be1a722a391f5721"
+
+[update]
+[update.modrinth]
+mod-id = "xXuFelru"
+version = "d8JY0GLH"

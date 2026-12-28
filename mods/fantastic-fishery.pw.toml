@@ -1,0 +1,13 @@
+name = "Fantastic Fishery"
+filename = "fantastic_fishery-neoforge-1.21.1-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pRHar9Sn/versions/RwD1T1ie/fantastic_fishery-neoforge-1.21.1-1.1.2.jar"
+hash-format = "sha512"
+hash = "149b769f6f7fb12d35b4708fe621fd06f840c59c755ef04599bff6440434c483482d24105ad4083543f03bde4243fc4a227431312a74705fc8919b138eacc7e2"
+
+[update]
+[update.modrinth]
+mod-id = "pRHar9Sn"
+version = "RwD1T1ie"
