@@ -1,5 +1,5 @@
 name = "AppleSkin"
-side = "client"
+side = "both"
 filename = "appleskin-neoforge-mc1.21-3.0.9.jar"
 
 [update.modrinth]

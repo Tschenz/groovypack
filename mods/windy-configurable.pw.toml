@@ -1,0 +1,13 @@
+name = "Windy: Configurable"
+filename = "Windy_NeoForge-1.21.1-v1.2.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NlIpLXyg/versions/wvfuVi1L/Windy_NeoForge-1.21.1-v1.2.1.1.jar"
+hash-format = "sha512"
+hash = "7f31c4e887614707c97c5f0a0d8192ed65d6d474c6cb8b0455ab979d1a51b9c7084b608572893802d8d26dd687037995e6bf48edf572e55cec3db97d8ddc54ae"
+
+[update]
+[update.modrinth]
+mod-id = "NlIpLXyg"
+version = "wvfuVi1L"

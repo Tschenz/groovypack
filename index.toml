@@ -6,6 +6,11 @@ hash = "c7bfef351745f41a87297176947fd72702b07606e74d9d875f3030c0ca971a4d"
 metafile = true
 
 [[files]]
+file = "mods/almanac.pw.toml"
+hash = "058613ce8e30cd24da08bbaab132c4b52daaf9081c7a740f731d3e48fc7d0d3e"
+metafile = true
+
+[[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "1801f6f6bf0bd7eaf33544c0ad137f9162aa35239a030efe29a899f5c28bddfa"
 metafile = true
@@ -17,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/appleskin.pw.toml"
-hash = "c0fd8175427f52205a7729f96d5022ab538e605b2863621587b7ac81ac7dd362"
+hash = "ab4196b5b60b26c8fc9e75518496ed392ad60dae06c214aff24084a938dfee21"
 metafile = true
 
 [[files]]
@@ -108,6 +113,11 @@ metafile = true
 [[files]]
 file = "mods/chalk.pw.toml"
 hash = "66a93f816beceddae4ed56e172ca1952b4eda2ec5d368e15faa950260a55ac11"
+metafile = true
+
+[[files]]
+file = "mods/chimes.pw.toml"
+hash = "c8b720dda31f66111e495493a4ead4a2027c67724388a519b1e45b66d46df129"
 metafile = true
 
 [[files]]
@@ -203,11 +213,6 @@ metafile = true
 [[files]]
 file = "mods/critters-and-companions.pw.toml"
 hash = "6510577a3f287e952ca1c3fde030cfbb8aac0dbfe0feaa24c6ef9b163fca8472"
-metafile = true
-
-[[files]]
-file = "mods/distanthorizons.pw.toml"
-hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
 metafile = true
 
 [[files]]
@@ -411,6 +416,16 @@ hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
+file = "mods/living-wind.pw.toml"
+hash = "d07b45760beb77c71e8046576a8fbbb153920a71249042c39f7dd530fd271d1f"
+metafile = true
+
+[[files]]
+file = "mods/lmd.pw.toml"
+hash = "768145ddbaa05b1ef49229dcdd6dfc6e3b1b63716d04a7546f4174324285fe25"
+metafile = true
+
+[[files]]
 file = "mods/man-of-many-planes.pw.toml"
 hash = "cb3339242a641dcc82c446ac5ea5da84d6f40f023cea5da617044d3f3f2ab9a5"
 metafile = true
@@ -458,6 +473,11 @@ metafile = true
 [[files]]
 file = "mods/notenoughrecipebook.pw.toml"
 hash = "b42d5025e0e69bf4f4acfb05f2b38bcf0056cd46ce8e2dda8daed348a1a97e06"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "7bf7212f59ed9818ee66b675b1fd10f53198e6ccbb7d03c019b631134400c9fe"
 metafile = true
 
 [[files]]
@@ -646,6 +666,11 @@ hash = "8e2a631be0d78b17cf7dd8c8d65df3cd839b4d6971dfc028a029c4287854d644"
 metafile = true
 
 [[files]]
+file = "mods/windy-configurable.pw.toml"
+hash = "e9b121ef8ff6415c681da3657171ae55714eb96cde803be07c934e37dd684d4e"
+metafile = true
+
+[[files]]
 file = "mods/world-preview-neoforged-unofficial.pw.toml"
 hash = "e7b937eee11430edcddc8985d59c7fddb8bd818a04b74d1b5f69cb19cb216320"
 metafile = true
@@ -662,37 +687,37 @@ metafile = true
 
 [[files]]
 file = "mods/yungs-better-desert-temples.pw.toml"
-hash = "c2cb28859e7bcc0eb4ce59c5792f90fa5f8ab8865f5867ba26a5a345ec60b498"
+hash = "02d58a40ba53a773f9a8e3af8d53df829e9ece0c6393ac0ef4b78645eb306bef"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-dungeons.pw.toml"
-hash = "1496ffa30020676979e65921b91e583a2fdc77e50001e2ed55f99edf1a0ae880"
+hash = "ed1d631155d86bd1db69efa9eb73ea299a5da46ab0744b3cad012010518dea98"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-jungle-temples.pw.toml"
-hash = "c2dc09f214e7c1cecca6cf434776c2616f6d36bd27c06a6b39f985da0453a4f5"
+hash = "6abc3dc949d06dc7281c679b6083b57e5ed04105a4f45d3ce2d761aa1f134e91"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-mineshafts.pw.toml"
-hash = "e839608ebc974e9e7819adc7bf29132ea86fc41b46af540fe0fa39b2007b2439"
+hash = "062d7788193594370ab54e4b0d28767de1b366c9bce607314cf496b9fba6e1ee"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-nether-fortresses.pw.toml"
-hash = "50c1731148d91a4ef05cfc47f759ca8fb3dad254e15ce4ecc5732d6fbfa68637"
+hash = "3468cf3e1d45d5a02ad6f6a5f011d9187b1df6b3f9db4ae2e76372ecb11c9d30"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-ocean-monuments.pw.toml"
-hash = "a2d7176026abf4a68a663b375811a603c508f36062cc7fb5b45416e1462682a8"
+hash = "fd585f449516790d2085279fba6999c09f57752b55ef96cb8361821d7eacc7f4"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-strongholds.pw.toml"
-hash = "03084966c05070b5c4b17cd89234f3c0d813940a2d76b405a6699deac10a0ab8"
+hash = "9459be33a7c5b88a4be0b2ea40a2506fec5fa9d05d302a34216e0ed140ff0990"
 metafile = true
 
 [[files]]
@@ -707,10 +732,10 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/miniature-shader.pw.toml"
-hash = "0f2f26736a3be534e447b12150be9688c56d0cdc14167c20aa41444fca90ca97"
+hash = "354ffb678e64257d0914aa7cc5639855f3f6e904abbff030addf28aa61f7523a"
 metafile = true
 
 [[files]]
 file = "shaderpacks/pastel-shaders.pw.toml"
-hash = "9ed826783419dc8a7945570d6c49e9a409dd93104beb3e798717ff57d5426c9a"
+hash = "c8b8303b4838fcf6ee787324f5916238cdcaac5400d9db84d6e092981e1728a5"
 metafile = true
