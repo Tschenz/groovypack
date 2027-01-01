@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "modlist.md"
+hash = "f1d20015d1bc26c75cffbb47bf98eb7d8ebd2747eb21bd02496f226bf24103d9"
+
+[[files]]
 file = "mods/aa4-atlas.pw.toml"
 hash = "c7bfef351745f41a87297176947fd72702b07606e74d9d875f3030c0ca971a4d"
 metafile = true
@@ -146,6 +150,11 @@ hash = "8d1fc2141e0bd27f3b18a717c1b3e37ff328aeb7a4e546d2124bd4564770421e"
 metafile = true
 
 [[files]]
+file = "mods/cozy-home-enhanced.pw.toml"
+hash = "6317989d8e3f38c162c9b77c8c7b7ee8c3d6a9d7292ab9f8fc37ce67622825c8"
+metafile = true
+
+[[files]]
 file = "mods/crash-assistant.pw.toml"
 hash = "f13994485d9005720181e64c20c8b20204edea6749030877fdcbe0b6fd6de443"
 metafile = true
@@ -252,7 +261,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
-hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+hash = "1b5b94a9387cef090db0f828e16e8a024269f503092d50e26b4f3b7e0551e487"
 metafile = true
 
 [[files]]
@@ -318,6 +327,11 @@ metafile = true
 [[files]]
 file = "mods/golem-overhaul.pw.toml"
 hash = "1dd77e06dcd06a82bd5e635e0a10ff6fbcefd607fbda7cca542316c4f4c4ab74"
+metafile = true
+
+[[files]]
+file = "mods/hearth-and-harvest.pw.toml"
+hash = "bebac0672b5e2b77c2829fdac9633351120576ad58346f3f2f695ca99aaeea09"
 metafile = true
 
 [[files]]
@@ -483,6 +497,11 @@ metafile = true
 [[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "7f4ce402273e2c18ee9cc39bd7f46e67ef8262a78884678b044118cdbe893469"
+metafile = true
+
+[[files]]
+file = "mods/patpat.pw.toml"
+hash = "adf185e896c8ba0ce8d10be91b42365c6a8f3d12033def5bb67dac7ed5795244"
 metafile = true
 
 [[files]]
@@ -728,6 +747,16 @@ metafile = true
 [[files]]
 file = "resourcepacks/create-immersive-aircrafts-resource-pack.pw.toml"
 hash = "b813f2597b3186c64d29ac596129f49161a2457d43a211f51b5f2daedaf6bd3d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/patpat-hide-hand.pw.toml"
+hash = "edf7ef34dcfb93268a05c9113240bd4c70d66796a5598459540acb0a018a3439"
+metafile = true
+
+[[files]]
+file = "resourcepacks/patpat-mwahmwah.pw.toml"
+hash = "5f6e70f923338a4cdfe18b3de975d6c29fe1378ea5f9e5d79c583e37057584bf"
 metafile = true
 
 [[files]]

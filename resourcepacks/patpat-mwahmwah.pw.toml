@@ -1,0 +1,13 @@
+name = "[PatPat] MwahMwah"
+filename = "mwahmwah.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/W3Y5hL3V/versions/HrT658ki/mwahmwah.zip"
+hash-format = "sha512"
+hash = "cbd149ddf9cab9e62a980bfae454405080b21806515be3bab7a5c9f2bbb332b41cc27fd4533001a7793b3cf05f3e7d75e8f2f441bee6d4b71e7e3c14948014ef"
+
+[update]
+[update.modrinth]
+mod-id = "W3Y5hL3V"
+version = "HrT658ki"

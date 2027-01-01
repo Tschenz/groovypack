@@ -1,0 +1,13 @@
+name = "Hearth and Harvest"
+filename = "hearthandharvest-1.21.1-1.5.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "133927b8ce3fb40b51c267a73d2bb0e3c25f800a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10687156
+project-id = 1212197

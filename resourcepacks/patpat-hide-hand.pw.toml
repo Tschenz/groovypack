@@ -1,0 +1,13 @@
+name = "[PatPat] Hide Hand"
+filename = "Hide Hand_1.0.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tffjwWUx/versions/t5wpGnEy/Hide%20Hand_1.0.0.zip"
+hash-format = "sha512"
+hash = "c5c70ca121b32d832f02e72335bc031b5ddf8e5d6f88852187ba044d5705dfb3d994c088c21a021be5da17a678e420f8d2bf6dd2de571fd08a01dce14f5f373d"
+
+[update]
+[update.modrinth]
+mod-id = "tffjwWUx"
+version = "t5wpGnEy"
