@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "1927d79c0137d7af25a97853c7f0f0370c87a93aa502d2ac5ed7440a1f99d897"
+
+[[files]]
 file = "modlist.md"
 hash = "f1d20015d1bc26c75cffbb47bf98eb7d8ebd2747eb21bd02496f226bf24103d9"
 
@@ -430,6 +434,11 @@ hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
 
 [[files]]
+file = "mods/just-enough-effect-descriptions-jeed.pw.toml"
+hash = "e869a63e93994ff0254ab63c7e5c14a713a0249fb06ed7c0ad35824ec31c8efc"
+metafile = true
+
+[[files]]
 file = "mods/kambrik.pw.toml"
 hash = "8a5e76693f22343bb2306011ad8018337971256a6f3b25cb03680b1d7d7470c1"
 metafile = true
@@ -496,7 +505,7 @@ metafile = true
 
 [[files]]
 file = "mods/mystical-oak-tree.pw.toml"
-hash = "4feba1880156b7ddcd29eab1c67a37e51d8915654c4f3db401b7f4d37c096e97"
+hash = "5ee268552c9337e720141a9d3fa03d260d1cc575b0359adbb1a0da566cc605e9"
 metafile = true
 
 [[files]]
