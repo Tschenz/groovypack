@@ -569,6 +569,11 @@ hash = "232cc64017e10c72eb65e1c210e6e1d14ce4391a2534912e023467dfc5f8ad1a"
 metafile = true
 
 [[files]]
+file = "mods/pneumono_gravestones.pw.toml"
+hash = "654d5644efc337c771dca57bdb6ee252bb179095dc0ac6705290a0520033f884"
+metafile = true
+
+[[files]]
 file = "mods/polymorph.pw.toml"
 hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
 metafile = true
