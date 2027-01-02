@@ -120,6 +120,11 @@ hash = "66a93f816beceddae4ed56e172ca1952b4eda2ec5d368e15faa950260a55ac11"
 metafile = true
 
 [[files]]
+file = "mods/chatanimation.pw.toml"
+hash = "452225b42720ba432bda88e31ec4fc11bd8783ae078012a5dca8bb2946f43079"
+metafile = true
+
+[[files]]
 file = "mods/chimes.pw.toml"
 hash = "c8b720dda31f66111e495493a4ead4a2027c67724388a519b1e45b66d46df129"
 metafile = true
@@ -127,6 +132,11 @@ metafile = true
 [[files]]
 file = "mods/chipped.pw.toml"
 hash = "24c6c3fe917ffbcef04e788dec3e003d0ed03433bc00f9cf4f23fe9b85636aa7"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
 
 [[files]]
@@ -147,6 +157,11 @@ metafile = true
 [[files]]
 file = "mods/cool-rain-reforged.pw.toml"
 hash = "8d1fc2141e0bd27f3b18a717c1b3e37ff328aeb7a4e546d2124bd4564770421e"
+metafile = true
+
+[[files]]
+file = "mods/coroutil.pw.toml"
+hash = "d901f874a1e09747b8d0d072c38c426eceead1f29c8ba36680f8f0082996b152"
 metafile = true
 
 [[files]]
@@ -440,6 +455,11 @@ hash = "768145ddbaa05b1ef49229dcdd6dfc6e3b1b63716d04a7546f4174324285fe25"
 metafile = true
 
 [[files]]
+file = "mods/log-begone.pw.toml"
+hash = "48bd525ac1cd8811759a7842548a49e51bd25455b8044f99a423d464987dfdc0"
+metafile = true
+
+[[files]]
 file = "mods/man-of-many-planes.pw.toml"
 hash = "cb3339242a641dcc82c446ac5ea5da84d6f40f023cea5da617044d3f3f2ab9a5"
 metafile = true
@@ -456,7 +476,12 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
+hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
 metafile = true
 
 [[files]]
@@ -631,7 +656,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
-hash = "63eeeb6266ee35ddc518c48ff10e46918e9f947ff484c73c40b529aeb0e985ee"
+hash = "c1b24c35177a8ff20b60daa46a73d7eae1984e32cf746a8f6f6d2d2975248764"
 metafile = true
 
 [[files]]
@@ -682,6 +707,11 @@ metafile = true
 [[files]]
 file = "mods/weather-glass.pw.toml"
 hash = "8e2a631be0d78b17cf7dd8c8d65df3cd839b4d6971dfc028a029c4287854d644"
+metafile = true
+
+[[files]]
+file = "mods/what-are-they-up-to.pw.toml"
+hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]
