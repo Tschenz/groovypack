@@ -340,7 +340,7 @@ metafile = true
 
 [[files]]
 file = "mods/genesis-world-previewer-pregenerator.pw.toml"
-hash = "c2945299d264e71ce94b396bd3b2b5a2085e2d013484450127fd088a5ae0a49e"
+hash = "2a4bae4394ec951da6af14df92552089f97eea4366d4408a77627bfb230aaa1e"
 metafile = true
 
 [[files]]
