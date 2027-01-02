@@ -70,6 +70,11 @@ hash = "5760e4954c75b641e9217036c6eef9cf1e3110375bd0326209ce92920033ce3a"
 metafile = true
 
 [[files]]
+file = "mods/balm.pw.toml"
+hash = "84350a627f0cd5f3daad01632565cb1e3999d031866bbb32d581922a5b80c0c4"
+metafile = true
+
+[[files]]
 file = "mods/bellsandwhistles.pw.toml"
 hash = "e1f4a53e3e52b534add5dd018597fefd345d9bd6350b9c46ef0ec281fc62af8e"
 metafile = true
@@ -237,6 +242,11 @@ metafile = true
 [[files]]
 file = "mods/critters-and-companions.pw.toml"
 hash = "6510577a3f287e952ca1c3fde030cfbb8aac0dbfe0feaa24c6ef9b163fca8472"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "a6967d761dde867ccc1af53dc9f4e530eb9917a9cb21d0fc15708e8cd2c0f2ba"
 metafile = true
 
 [[files]]
